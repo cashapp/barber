@@ -5,12 +5,15 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/Build.yml':
         - 'actions/checkout@v3.7.0'
-        - 'mathieudutour/github-tag-action@v6.1'
+        - 'mathieudutour/github-tag-action@v7.0.0'
         - 'mikepenz/action-junit-report@v3.8.0'
     '.github/workflows/Publish-Website.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-python@v3.1.0'
-        - 'jamesives/github-pages-deploy-action@releases/v3'
+        - 'jamesives/github-pages-deploy-action@3.7.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v3.7.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
         ref: 'v2.8.0'
@@ -27,14 +30,19 @@ dependencies:
         commit: 'sha1-9c644ca2ab8e57ea0a487b5ec2f8290740378bfd'
         owner_id: 44036562
         repo_id: 192625525
-    'jamesives/github-pages-deploy-action@releases/v3':
-        ref: 'releases/v3'
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
+    'jamesives/github-pages-deploy-action@3.7.1':
+        ref: '3.7.1'
         commit: 'sha1-132898c54c57c7cc6b80eb3a89968de8fc283505'
         owner_id: 10888441
         repo_id: 173468816
-    'mathieudutour/github-tag-action@v6.1':
-        ref: 'v6.1'
-        commit: 'sha1-fcfbdceb3093f6d85a3b194740f8c6cec632f4e2'
+    'mathieudutour/github-tag-action@v7.0.0':
+        ref: 'v7.0.0'
+        commit: 'sha1-af99e60ce8132224b8e6ebab5023449fe256ed46'
         owner_id: 3254314
         repo_id: 218823535
     'mikepenz/action-junit-report@v3.8.0':
