@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/Build.yml':
         - 'actions/checkout@v3.7.0'
-        - 'mathieudutour/github-tag-action@v6.1'
+        - 'mathieudutour/github-tag-action@v7.0.0'
         - 'mikepenz/action-junit-report@v3.8.0'
     '.github/workflows/Publish-Website.yml':
         - 'actions/checkout@v2.8.0'
@@ -40,9 +40,9 @@ dependencies:
         commit: 'sha1-132898c54c57c7cc6b80eb3a89968de8fc283505'
         owner_id: 10888441
         repo_id: 173468816
-    'mathieudutour/github-tag-action@v6.1':
-        ref: 'v6.1'
-        commit: 'sha1-fcfbdceb3093f6d85a3b194740f8c6cec632f4e2'
+    'mathieudutour/github-tag-action@v7.0.0':
+        ref: 'v7.0.0'
+        commit: 'sha1-af99e60ce8132224b8e6ebab5023449fe256ed46'
         owner_id: 3254314
         repo_id: 218823535
     'mikepenz/action-junit-report@v3.8.0':
